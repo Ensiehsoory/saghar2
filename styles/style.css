@@ -1,0 +1,177 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Homa, sans-serif;
+}
+
+@font-face {
+  font-family: Homa;
+  src: url(Font/Homa.ttf);
+}
+body {
+background-color: #F5F5DC;
+}
+a {
+  text-decoration: none;
+  color: #333;
+}
+
+main {
+  padding: 50px;
+}
+section {
+  margin: 20px;
+}
+.SpecialProduct {
+  display: flex;
+  gap: 10px;
+  justify-content: space-evenly;
+  align-items: center;
+
+}
+.SpecialProduct .product {
+  padding: 300px;
+  border-radius: 27px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+
+.SpecialProduct .deco2  {
+  background-image: url(../img/پذیرایی2.jpg);
+}
+.SpecialProduct .deco3 {
+  background-image: url(../img/اتاق\ خواب3.jpg); 
+}
+.SpecialProduct .deco4 {
+  background-image: url(../img/اتاق\ کودک۱.jpg); 
+}
+.SpecialProduct .deco5 {
+  background-image: url(../img/اشپزخانه1.jpg);
+}
+.SpecialProduct .deco6 {
+  background-image: url(../img/حمام.jpg);
+}
+.SpecialProduct .deco7 {
+  background-image: url(../img/بالکن.jpg);
+}
+.SpecialProduct .deco8 {
+  background-image: url(../img/راه\ پله۱.jpg);
+}
+
+.SpecialProduct .deco9 {
+  background-image: url(../img/deco9.jpg);
+}
+
+.SpecialProduct .deco10 {
+  background-image: url(../img/deco10.jpg);
+}
+
+
+
+.SpecialProduct .product a {
+ display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 10px;
+  background-color: rgba(128, 128, 128, 0.178);
+  color: white;
+  padding: 5px 8px;
+  margin: 1px 5px;
+  border-radius: 8px;
+  min-width: 100px;
+  max-width: 350px;
+  position: absolute;
+  right: 30px;
+  bottom: 45px;
+  width: 220px;
+  height: 60px;
+  font-size: 23px;
+
+  
+}
+.SpecialProduct .product a i {
+  background-color: #a3a3a3;
+  padding: 5px;
+  border-radius: 50%;
+}
+
+.allProductsBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px;
+}
+.allProductsBtn a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 280px;
+  background-color: #ffca7e;
+  color: white;
+  padding: 10px 40px;
+  border-radius: 8px;
+}
+.allProductsBtn a i {
+  background-color: #ffd293;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.productsList {
+  justify-content: space-evenly;
+  display: flex;
+  gap: 10px;
+}
+.productsList .productx .productImg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+}
+.productsList .productx:nth-of-type(1) .productImg {
+  background-color: rgb(248, 185, 216);
+}
+.productsList .productx:nth-of-type(2) .productImg {
+  background-color:rgb(179, 183, 190) ;
+}
+.productsList .productx:nth-of-type(3) .productImg {
+  background-color: rgb(251, 251, 249);
+}
+.productsList .productx:nth-of-type(4) .productImg {
+  background-color: rgb(226, 250, 252);
+}
+.productsList .productx:nth-of-type(5) .productImg {
+  background-color: rgb(225, 220, 164);
+}
+
+.productsList .productx .productImg img {
+  width: 100%;
+}
+.productsList .productx {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.productsList .productx .productName {
+  transform: translateY(-20px);
+  background-color: white;
+  padding: 10px 50px;
+  border-radius: 30px;
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.486);
+}
+
+
+.rounded-frame {
+  width: 920px;
+  height: 736px;
+  border-radius: 27px;
+  overflow: hidden;
+  position: relative;
+}

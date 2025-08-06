@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="web icon" href="logo/decor logo.png">
+    <style>
+       
+        @font-face {
+            font-family: Homa;
+            src: url(/Font/Homa.ttf);
+        }
+        
+        .about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.about-section {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 80px;
+}
+
+.right-text {
+  flex-direction: row;
+}
+
+.left-text {
+  flex-direction: row-reverse;
+}
+
+.text-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.image-content {
+  flex: 1;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.hover-zoom {
+  transition: transform 0.5s;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hover-zoom:hover {
+  transform: scale(1.05);
+}
+
+.achievement-list {
+  margin-top: 20px;
+  list-style-type: none;
+  padding: 0;
+}
+
+.achievement-list li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-right: 25px;
+}
+
+.achievement-list li:before {
+  content: "✓";
+  position: absolute;
+  right: 0;
+  color: #4CAF50;
+}
+
+.process-steps {
+  counter-reset: step;
+  list-style-type: none;
+  padding: 0;
+}
+
+.process-steps li {
+  margin-bottom: 15px;
+  position: relative;
+  padding-right: 35px;
+}
+
+.process-steps li:before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  right: 0;
+  background: #ffca7e;
+  color: white;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.cta-button {
+  display: inline-block;
+  background: #ffca7e;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 20px;
+  transition: background 0.3s;
+}
+
+.cta-button:hover {
+  background: #D35400;
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+  }
+  
+  .right-text, .left-text {
+    flex-direction: column;
+  }
+  
+  .text-content, .image-content {
+    width: 100%;
+  }
+}
+    </style>
+    <title>درباره ما</title>
+</head>
+
+<body>
+    <header>
+      <div class="logo">
+        <img src="logo/decor logo.png" alt="">
+      </div>
+      <div class="menu">
+        <ul>
+          <li><a href="index.html">صفحه اصلی</a></li>
+          <li><a href="serveces.html">خدمات</a></li>
+          <li><a href="portfolio.html">نمونه کارها</a></li>
+          <li><a href="about us.html">درباره ما</a></li>
+          <li><a href="ContactForm.html">ارتباط با ما</a></li>
+        </ul>
+      </div>
+      <div class="search">
+        <div class="searchbox">
+          <input id="input" class="input" name="text" type="text" placeholder="جست و جو کنید..." />
+          <label class="labelforsearch" for="input">
+            <i class="fa fa-search"></i>
+          </label>
+        </div>
+        <div class="btn">
+          <a href="LoginForm.html"><i class="fa fa-user"></i></a>
+          <a href="https://www.instagram.com/lle0r2?igsh=OGQ5ZDc2ODk2ZA=="><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-telegram">
+          
+          </i></a>
+        </div>
+      </div>
+    </header>
+       <main>
+<div class="about-container">
+  <section class="about-section right-text">
+    <div class="text-content">
+      <h2>داستان شکل‌گیری ما</h2>
+      <p>
+        به سایت طراحی دکوراسیون داخلی دکووی خوش آمدید.
+        </p>
+        <p>
+         داستان از این قراره که طی چند ماه گذشته از شتاب دهنده نمکدان با من تماس گرفته شد در رابطه با اینکه ایا دوست دارم 
+         در کلاس های اموزش طراحی وبسایت شرکت کنم؟ قطعا جوابم اره بود. بعد از اون من وارد دپارتمان اموزشی شدم
+         و با فیلم های اموزشی که مسئول محترممون خانوم سوری فرستادن شروع 
+         به یادگیری طراحی وبسایت کردم. پس در کل میشه گفت که این سایت در اصل یک نمونه کار هست.
+      </p>
+    </div>
+    <div class="image-content">
+      <img src="img/sait.jpg" class="hover-zoom">
+    </div>
+  </section>
+
+  <section class="about-section left-text">
+    <div class="image-content">
+      <img src="img/Sait2.jpg" class="hover-zoom">
+    </div>
+    <div class="text-content">
+      <h2>فلسفه طراحی ما</h2>
+      <p>
+      من ui یا همون ظاهر سایت رو با نرم افزار فیگما طراحی کردم هرچند که ساده بنظر میرسه اما تمامش از قبل ایده گرفته شده و جوری طراحی شده که تقلید و یا کپی برداری از سایت های دیگه نباشه. و بعد براساس اون طراحی شروع به کد نویسی کردم. برای انجام این کار  از زبان های زیر استفاده کردم :
+      </p>
+      <div class="design-principles">
+        <div class="principle">
+         <ul class="achievement-list">
+        <li>✅ زبان html</li>
+        <li>✅ زبان css</li>
+        <li>✅زبان bootstrap</li>
+      </ul
+        </div>
+        <div class="principle">
+         
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section right-text">
+    <div class="text-content">
+      <h2>فرآیند کار ما</h2>
+      <ol class="process-steps">
+        <li>یادگیری انواع زبان های برنامه نویسی</li>
+        <li>طراحی مفهومی و ارائه طرح</li>
+        <li>توسعه طرح نهایی</li>
+        <li>اجرا به عنوان نمونه کار</li>
+      </ol>
+      <a href="serveces.html"  class="cta-button">درخواست مشاوره رایگان</a>
+    </div>
+    <div class="image-content">
+      <img src="img/Sait3.jpg" alt="فرآیند طراحی دکوراسیون" class="hover-zoom">
+    </div>
+  </section>
+
+</div>
+       </main>
+
+    <footer>
+        <div class="about-footer">
+            <p class="footer-title">درباره ی ما</p>
+            <div class="about-footer-content">
+                <img src="logo/decor logo.png" alt="" width="100px">
+                <p class="footer-text">شیراز ، معالی اباد</p>
+                <p class="footer-note">لطفا بدون هماهنگی قبلی به دفتر مراجعه نفرمایید</p>
+            </div>
+        </div>
+        
+        <div class="trust-footer">
+            <p class="footer-title">نماد اعتماد</p>
+            <div class="trust-logo">
+                <img src="logo/81 1.png" alt="نماد اعتماد الکترونیکی" width="100">
+            </div>
+            <div class="trust-footer-content">
+            </div>
+        </div>
+        
+        <div class="contact-footer">
+            <p class="footer-title">تماس با ما</p>
+            <div class="contact-footer-content">
+                <div class="social-media">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <p class="footer-text">پشتیبانی: ۰۹۹۹۹۹۹۹۹۹۹</p>
+                <p class="footer-text">شنبه تا چهارشنبه 8 صبح تا 6 بعدازظهر</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">قوانین و مقررات</a>
+                    <a href="#" class="footer-link">وبلاگ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

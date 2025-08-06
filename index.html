@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/footer.css" />
+    <link rel="web icon" href="logo/decor logo.png">
+    <title> دکووی| DecoVee</title>
+
+    <style>
+     .products-container {
+  max-width: 1400px; 
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.products-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap; 
+}
+
+.product {
+  flex: 0 0 calc(25% - 15px); 
+  box-sizing: border-box;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.product img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.product-info h3 {
+  font-size: 17px;
+  margin: 15px 0 10px;
+  color: #333;
+}
+
+.price {
+  color: #e63946;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.price span {
+  color: #777;
+  font-size: 14px;
+}
+
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .faq-section {
+            flex: 1;
+            min-width: 300px;
+            background: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .form-section {
+            flex: 1;
+            min-width: 300px;
+            background: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .faq-item {
+            margin-bottom: 15px;
+        }
+        .faq-question {
+            font-weight: bold;
+            color: #2c3e50;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-answer {
+            display: none;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+        .faq-question:hover {
+            color: #3498db;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        input, textarea, select {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+        h3 {
+      display: flex;
+      justify-content: center; 
+      align-items: center; 
+      color: #ffca7e;
+        }
+        
+    .divider {
+      width: 100%;
+      height: 3px;
+      background-color: #ffca7e;
+      margin: 0 auto 30px auto;
+      border-radius: 2px;
+    }
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Tahoma', sans-serif;
+      background-color: #f3f3f3;
+      margin: 0;
+      padding: 2rem;
+      direction: rtl;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .workflow-box {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      max-width: 500px;
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .workflow-box h4 {
+      color: #d44c4c;
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .workflow-box h2 {
+      font-size: 1.5rem;
+      color: #333;
+      margin: 0 0 1rem;
+    }
+
+    .workflow-box h3 {
+      font-size: 1.1rem;
+      font-weight: normal;
+      color: #444;
+      margin-bottom: 2rem;
+    }
+
+    .step {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.8rem 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .step:last-child {
+      border-bottom: none;
+    }
+
+    .step-icon {
+      width: 24px;
+      height: 24px;
+      fill: #555;
+      flex-shrink: 0;
+    }
+
+    .step-text {
+      font-size: 1rem;
+      color: #333;
+    }
+
+    .image-box {
+      flex: 1;
+      max-width: 500px;
+      min-width: 300px;
+      text-align: center;
+    }
+
+    .image-box img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .workflow-box,
+      .image-box {
+        max-width: 100%;
+      }
+    }
+    
+  .img {
+  margin-top: 10px;
+  background-size: cover; 
+  object-fit: cover;
+  width: 80%; 
+  height: auto; 
+  aspect-ratio: 1200/590; 
+  padding: x; 
+  display: block; 
+  margin-left: auto;
+  margin-right: auto;
+}  
+     
+</style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="logo/decor logo.png" alt="">
+      </div>
+      <div class="menu">
+        <ul>
+          <li><a href="index.html">صفحه اصلی</a></li>
+          <li><a href="serveces.html">خدمات</a></li>
+          <li><a href="portfolio.html">نمونه کارها</a></li>
+          <li><a href="about us.html">درباره ما</a></li>
+          <li><a href="ContactForm.html">ارتباط با ما</a></li>
+        </ul>
+      </div>
+      <div class="search">
+        <div class="searchbox">
+          <input id="input" class="input" name="text" type="text" placeholder="جست و جو کنید..." />
+          <label class="labelforsearch" for="input">
+            <i class="fa fa-search"></i>
+          </label>
+             
+        </div>
+        <div class="btn">
+          <a href="LoginForm.html"><i class="fa fa-user"></i></a>
+          <a href="https://www.instagram.com/lle0r2?igsh=OGQ5ZDc2ODk2ZA=="><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-telegram">
+          
+          </i></a>
+        </div>
+      </div>
+    </header>
+
+
+
+    <main>
+
+ <div >
+          <img class="img" src="img/بنر.jpg" alt="انواع ساز ها ">
+    </div>
+
+      <section class="SpecialProduct">
+        <div class="text" >
+          <p>
+به سایت خدمات دکوراسیون داخلی ما خوش آمدی؛
+         </p>
+         <p>
+         جایی که هنر و زندگی در هم می‌آمیزند تا رویاهای تو را به واقعیت بدل کنند.
+ ما باور داریم که خانه فقط چهار دیوار و یک سقف نیست،
+بلکه زنده‌ترین اثر هنری است که هر روز در آن زندگی می‌کنی.
+طراحی که با روح تو سخن می‌گوید...
+ما گوش می‌دهیم تا صدای سلیقه‌ات را بشنویم،
+ می‌نگریم تا رویاهایت را درک کنیم و سپس با قلم‌موی خلاقیت، طرحی می‌کشیم که انگار سال‌هاست در ذهن تو نقش بسته است. از سبک مینیمال که مانند سکوتِ عمیق است تا طرح‌های کلاسیک که همچون سمفونیِ زمان می‌مانند،
+ هر آنچه را که دوست داری، برایت خلق می‌کنیم.
+جزئیاتی که زندگی را تغییر می‌دهند...
+ما به جزئیات باور داریم؛ همان ریزه‌کاری‌هایی که شاید در نگاه اول دیده نشوند، اما حضوری نرم و گرم دارند. نورپردازی که مانند ماهِ آرام بر فضایت می‌تابد، رنگ‌هایی که با احساست هم‌نوا می‌شوند، مبلمانی که آغوشش به راحتی خاطرات کودکی است و هر تزئینی که قصه‌ای از زیبایی را روایت می‌کند.
+
+از رویا تا واقعیت...
+ما فقط طراحی نمی‌کنیم، بلکه همراه تو قدم می‌زنیم تا مسیر دشوار انتخاب‌ها را آسان کنیم. از نخستین مشاوره تا روزی که کلید خانه‌ات را می‌گیری و با چشمانی درخشان می‌گویی: "این دقیقاً همان چیزی است که می‌خواستم!"
+
+خانهٔ تو، شعرِ ماست...
+بیا تا این شعر را با هم بنویسیم؛ با واژه‌هایی از چوب و سنگ، با قافیه‌هایی از نور و رنگ، و با وزنی از هماهنگی و زیبایی.
+         </p>
+<p>
+«خانه، آینه‌ای از روح ساکنانش است؛ پس بگذارید زیبا باشد.»
+         </p>
+          
+        </div>
+          
+      </section>
+
+
+  <div class="container">
+    
+    <div class="workflow-box">
+      <h4>روال کار</h4>
+      <h2>در دکووی </h2>
+      <h3>شامل چه مراحلی می‌شود؟</h3>
+
+      <div class="step">
+        <svg class="step-icon" viewBox="0 0 24 24"><path d="M12 12c2.67 0 8 1.34 8 4v2h-16v-2c0-2.66 5.33-4 8-4zm0-2c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z"/></svg>
+        <div class="step-text">بازدید حضوری</div>
+      </div>
+
+      <div class="step">
+        <svg class="step-icon" viewBox="0 0 24 24"><path d="M3 6v12c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-12h-18zm16 12h-14v-10h14v10zm-7-3h5v2h-5v-2zm0-4h5v2h-5v-2zm-6 4h4v2h-4v-2zm0-4h4v2h-4v-2z"/></svg>
+        <div class="step-text">برآورد جامع مالی پروژه</div>
+      </div>
+
+      <div class="step">
+        <svg class="step-icon" viewBox="0 0 24 24"><path d="M21 16v-8l-9-5-9 5v8l9 5 9-5zm-9 2.18l-7-3.89v-5.57l7 3.89v5.57zm1-5.57l7-3.89v5.57l-7 3.89v-5.57z"/></svg>
+        <div class="step-text">طراحی دوبعدی و سه‌بعدی</div>
+      </div>
+
+      <div class="step">
+        <svg class="step-icon" viewBox="0 0 24 24"><path d="M16.5 2c-.83 0-1.5.67-1.5 1.5v1h-6v-1c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v1h-2v2h1l1.6 12.4c.08.64.63 1.1 1.28 1.1h9.24c.65 0 1.2-.46 1.28-1.1l1.6-12.4h1v-2h-2v-1c0-.83-.67-1.5-1.5-1.5zm-9 4h9l-1.3 10h-6.4l-1.3-10z"/></svg>
+        <div class="step-text">عملیات اجرایی</div>
+      </div>
+
+      <div class="step">
+        <svg class="step-icon" viewBox="0 0 24 24"><path d="M12 3c-4.97 0-9 3.58-9 8 0 3.44 2.4 6.35 5.71 7.59l-1.17 1.17c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l1.81-1.81c.79.14 1.61.22 2.44.22 4.97 0 9-3.58 9-8s-4.03-8-9-8zm0 14c-3.31 0-6-2.24-6-5s2.69-5 6-5 6 2.24 6 5-2.69 5-6 5z"/></svg>
+        <div class="step-text">پشتیبانی و گارانتی</div>
+      </div>
+    </div>
+
+    
+    <div class="image-box">
+      <img src="img/ایده.jpg" alt="تصویر روند کار">
+    </div>
+
+  </div>
+
+<section>
+      <div class="allProducts"></div>
+      <div>
+      <h3>جدیدترین دکوراسیون ها</h3 >
+      <div class="divider"></div>
+      </div>
+<div class="products-container">
+  <div class="products-row first-row">
+    
+    <div class="product">
+      <img src="img/اصلی1.jpg">
+      <div class="product-info">
+        <p>
+          بازسازی منزل کد: 101 
+          <p>
+          سبک مدرن در طراحی دکوراسیون داخلی
+        </p>
+      </div>
+    </div>
+    
+    <div class="product">
+      <img src="img/اصلی۲.jpg">
+      <div class="product-info">
+        <p>
+          طراحی دکور راهرو کد: 102
+        </p>
+        <p>قرار دادن لوازم دکوری برای نمای بهتر راهرو</p>
+      </div>
+    </div>
+
+ <div class="product">
+      <img src="img/اصلی۱۲.jpg" height="400px">
+      <div class="product-info">
+         <p>طراحی دکور: 103</p>
+          <p>تزیین و طراحی دکور بالکن </p>
+      </div>
+    </div>
+    
+       <div class="product">
+      <img src="img/اصلی۱۰.jpg">
+      <div class="product-info"> 
+       <p>طراحی دکور: 104</p>
+        <p>دکوراسیون حمام و سرویس بهداشتی</p>
+       
+      </div>
+    </div>
+
+  <div class="products-row second-row">
+   
+    <div class="product">
+      <img src="img/اصلی۱۱.jpg">
+      <div class="product-info">
+        <p>طراحی دکور کد: 105</p>
+        <p>سبک مینیمال دکور اتاق پذیرایی</p>
+      </div>
+    </div>
+    
+    <div class="product">
+      <img src="img/اصلی۶.jpg">
+      <div class="product-info">
+        <p>طراحی دکور کد: 106</p>
+        <p>طراحی با هماهنگی و ترکیب رنگ های سرد و گرم</p>
+      </div>
+    </div>
+    
+    <div class="product">
+      <img src="img/اصلی ۷.jpg">
+      <div class="product-info">
+          <p>طراحی دکور: 107</p>
+        <p>دکوراسیون پذیرایی با تم سیاه و سفید</p>
+      </div>
+    </div>
+    
+    <div class="product">
+      <img src="img/اصلی۸.jpg">
+      <div class="product-info">
+         <p>طراحی دکور کد: 108</p>
+        <p>طراحی کتابخانه تو کار</p>
+      </div>
+    </div>
+   
+  </div>
+</div>
+</section>
+      <div class="allProductsBtn">
+        <a href="serveces.html">مشاهده همه خدمات <i class="fa fa-arrow-left"></i></a>
+      </div>
+
+      <section class="productsList">
+        <div class="productx">
+          <div class="productImg">
+            <img src="img/بچه.png" />
+          </div>
+          <div class="productName">
+            <a href="babe.html">اتاق کودک</a>
+          </div>
+        </div>
+        <div class="productx">
+          <div class="productImg">
+            <img src="img/پذیرایی.png" />
+          </div>
+          <div class="productName">
+          <a href="catering.html"> پذیرایی</a>
+          </div>
+        </div>
+        <div class="productx">
+          <div class="productImg">
+            <img src="img/راه پله.png" />
+          </div>
+          <div class="productName">
+            <a href="staircase.html">راه پله</a>
+          </div>
+        </div>
+        <div class="productx">
+          <div class="productImg">
+            <img src="img/آشپزخانه.png" />
+          </div>
+          <div class="productName">
+            <a href="kitchen.html"> اشپزخانه</a>
+          </div>
+        </div>
+        <div class="productx">
+          <div class="productImg">
+            <img src="img/محل کار.png" />
+          </div>
+          <div class="productName">
+            <a href="workplace.html">محل کار</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="SpecialProduct">
+        <div class="product deco9">
+        
+          <a href="#" class="shopbtn" style="background-color: #a59b8f;"
+            >  ثبت سرویس <i class="fa fa-arrow-left" style="background-color: #d2c4b2;"></i
+          ></a>
+
+        </div>
+        <div class="product deco10">
+        
+          <a href="#" class="shopbtn" style="background-color: #a9a798;"
+            >ثبت سرویس <i class="fa fa-arrow-left" style="background-color: #c7c5b9;"></i
+          ></a>
+      
+        </div>
+      </section>
+
+
+ <h1>سوالات متداول و درخواست مشاوره رایگان</h1>
+    
+    <div class="container">
+      
+        <div class="faq-section">
+            <h2>سوالات متداول</h2>
+            
+             <div class="faq-item">
+                <div class="faq-question" onclick="toggleAnswer(this)">
+                    <span>هزینه بازسازی در سال 1404 چقدره است؟</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    هزینه بازسازی و دکوراسیون خانه، دفتر کار، ویلا یا فروشگاه تماماً به خود شما بستگی دارد! شما به عنوان صاحب ملک، بر اساس میزان بودجه خود این توانایی را دارید تا از بین بیش از 300 آیتم و ابزار بازسازی، انتخاب‌های خود را انجام دهید و هزینه نهایی بعد از آن تعیین می‌شود. مشاوران شرکت تهران ایده در این مسیر به طور کامل شما را همراهی می‌کنند.:cite[4]:cite[8].
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleAnswer(this)">
+                    <span>چرا باید واحدم را برای بازسازی به دکووی بسپارم؟</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+دکووی با داشتن یک تیم قدرتمند، بهترین خدمات را برای شما در نظر گرفته است. در صورت همکاری با ما، در قبال هزینه پرداختی بیشترین خدمات ممکن را دریافت می‌کنید. کیفیت تجهیزات و متریالی که ما برای انجام کار بازسازی استفاده می‌کنیم بسیار بالاست. داشتن نفوذ در صنعت بازسازی و طراحی دکوراسیون داخلی باعث شده است تا با تأمین‌کنندگان دست‌اول در ارتباط باشیم و تجهیزات را با کمترین قیمت وبهترین کیفیت تهیه کنیم. :cite[1]:cite[4].
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleAnswer(this)">
+                    <span>بازسازی خانه معمولا چقدر زمان می‌برد؟</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    میزان زمان لازم برای اجرایی کردن پروژه بر اساس حجم کار و مکان بازسازی به طور کامل متفاوت است. برخی از بازسازی‌ها طی دو هفته انجام می‌شوند؛ در صورتی که برخی حجم کار بالایی دارند و بازسازی 5 الی 6 ماه زمان می‌برد. مسئله مهم این است که مجموعه طبق تاریخ تعیین شده کار را شروع کند و مطابق تاریخ موعود، پروژه را به صورت آماده و بدون تاخیر به دست مشتری رساند؛ همچنین مجموعه باید برای منطقی و اجرایی بودن تاریخ تعیین شده، ضمانت در نظر بگیرد.:cite[3]:cite[8].
+                </div>
+            </div>
+            
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleAnswer(this)">
+                    <span>آیا لازم است برای بازسازی واحد به صورت تخلیه باشد؟</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+اگر حجم بازسازی کم است، نیازی به تخلیه منزل یا ملک نیست؛ اما اگر حجم بازسازی زیاد است و باید به طور گسترده انجام شود، نیاز است تا در زمان بازسازی ملک را تخلیه کنید. انجام این کار باعث می‌شود تا تیم اجرایی کارها را در کمترین زمان و به بهترین شکل پیش ببرد و برای جا به جایی وسایل، دچار محدودیت و مشکل نشود.:cite[4]:cite[8].
+                </div>
+            </div>
+           
+        </div>
+        
+        <div class="form-section">
+            <h2>درخواست مشاوره رایگان</h2>
+            
+            <form action="#" method="POST">
+                <input type="text" name="name" placeholder="نام و نام خانوادگی" required>
+                <input type="email" name="email" placeholder="ایمیل">
+                <input type="tel" name="phone" placeholder="شماره تماس" required dir="rtl">
+                <select name="subject" required>
+                    <option value="" disabled selected>موضوع مشاوره</option>
+                    <option value="business">نصب و راه اندازی</option>
+                    <option value="education">تعمیرات تخصصی</option>
+                    <option value="immigration">بازدید کارشناسی</option>
+                    <option value="other">سایر خدمات</option>
+                </select>
+                <textarea name="message" rows="5" placeholder="توضیحات یا سوالات شما"></textarea>
+                <button type="submit">ارسال درخواست</button>
+            </form>
+        </div>
+    </div>
+    
+    <script>
+        function toggleAnswer(element) {
+            const answer = element.nextElementSibling;
+            const icon = element.querySelector('span:last-child');
+            
+            if (answer.style.display === 'block') {
+                answer.style.display = 'none';
+                icon.textContent = '+';
+            } else {
+                answer.style.display = 'block';
+                icon.textContent = '-';
+            }
+        }
+    </script>
+
+    </main>
+
+
+
+
+
+     <footer>
+        <div class="about-footer">
+            <p class="footer-title">درباره ی ما</p>
+            <div class="about-footer-content">
+                <img src="logo/decor logo.png" alt="" width="100px">
+                <p class="footer-text">شیراز ، معالی اباد</p>
+                <p class="footer-note">لطفا بدون هماهنگی قبلی به دفتر مراجعه نفرمایید</p>
+            </div>
+        </div>
+        
+        <div class="trust-footer">
+            <p class="footer-title">نماد اعتماد</p>
+            <div class="trust-logo">
+                <img src="logo/81 1.png" alt="نماد اعتماد الکترونیکی" width="100">
+            </div>
+            <div class="trust-footer-content">
+            </div>
+        </div>
+        
+        <div class="contact-footer">
+            <p class="footer-title">تماس با ما</p>
+            <div class="contact-footer-content">
+                <div class="social-media">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <p class="footer-text">پشتیبانی: ۰۹۹۹۹۹۹۹۹۹۹</p>
+                <p class="footer-text">شنبه تا چهارشنبه 8 صبح تا 6 بعدازظهر</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">قوانین و مقررات</a>
+                    <a href="#" class="footer-link">وبلاگ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
